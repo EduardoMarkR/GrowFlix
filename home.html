@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Growflix | Home</title>
+
+  <link rel="shortcut icon" href="./assets/images/logo-growflix.svg" type="image/x-icon" />
+  <link rel="stylesheet" href="./assets/libs/bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body class="home-page">
+
+  <header class="home-hero" id="inicio">
+    <nav class="home-navbar">
+      <a href="./index.html">
+        <img src="./assets/images/logo-growflix.svg" alt="Growflix" class="logo-growflix-home">
+      </a>
+
+      <ul class="home-nav-list">
+        <li><a href="./index.html">Início</a></li>
+        <li><a href="#growcast-section">Growcast[episódios]</a></li>
+        <li><a href="#webinar-section">Webinar em Flutter</a></li>
+        <li><a href="#uxui-section">Jornada UX/UI</a></li>
+        <li><a href="#diversos-section">Diversos</a></li>
+      </ul>
+    </nav>
+
+    <div class="home-hero-content">
+      <p>PODCAST</p>
+      <h1>GROWCAST</h1>
+      <a href="#growcast-section" class="btn-home-play">▶ Assistir</a>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section class="videos-section" id="growcast-section">
+      <h2>Growcast [Episódios]</h2>
+      <div class="videos-grid" id="growcast"></div>
+    </section>
+
+    <section class="videos-section" id="webinar-section">
+      <h2>Webinar em Flutter</h2>
+      <div class="videos-grid" id="webinar-flutter"></div>
+    </section>
+
+    <section class="videos-section" id="uxui-section">
+      <h2>Jornada UX/UI</h2>
+      <div class="videos-grid" id="ux-ui"></div>
+    </section>
+
+    <section class="videos-section" id="diversos-section">
+      <h2>Diversos</h2>
+      <div class="videos-grid" id="diversos"></div>
+    </section>
+  </main>
+
+  <footer class="home-footer">
+    <p class="footer-phone">Dúvidas? Ligue 0800 591 8942</p>
+
+    <div class="footer-links">
+      <div>
+        <a href="#">Perguntas frequentes</a>
+        <a href="#">Relações com investidores</a>
+        <a href="#">Formas de assistir</a>
+        <a href="#">Informações corporativas</a>
+        <a href="#">Só na Growflix</a>
+      </div>
+
+      <div>
+        <a href="#">Central de Ajuda</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">Entre em contato</a>
+      </div>
+
+      <div>
+        <a href="#">Conta</a>
+        <a href="#">Resgatar cartão pré-pago</a>
+        <a href="#">Privacidade</a>
+        <a href="#">Teste de velocidade</a>
+      </div>
+
+      <div>
+        <a href="#">Media Center</a>
+        <a href="#">Comprar cartão pré-pago</a>
+        <a href="#">Preferências de cookies</a>
+        <a href="#">Avisos legais</a>
+      </div>
+    </div>
+
+    <p class="footer-copy">Growflix Growdev</p>
+  </footer>
+
+  <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+      <div class="modal-content bg-black">
+        <div class="modal-header border-0">
+          <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal"></button>
+        </div>
+
+        <div class="modal-body p-0">
+          <div class="ratio ratio-16x9">
+            <iframe id="videoFrame" src="" title="Vídeo Growflix" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/libs/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+</html>
